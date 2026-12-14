@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@font-face{
-  font-family: 'ibad';
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@font-face {
+  font-family: "ibad";
   src: url("AgravePro-VariableFont_wght.ttf");
 }
 
@@ -30,15 +30,14 @@ h2 {
 } */
 
 /* * { */
-  /* background-color: blue; */
-  /* margin: 1px;
+/* background-color: blue; */
+/* margin: 1px;
     border: white 1px solid; */
 /* } */
 
 /* div#one p {
   background-color: blue;
 } */
-
 
 /* TYPE Selector */
 /* p {
@@ -114,19 +113,151 @@ a:visited {
   color: pink;
 }
 
-
 button {
   background-color: burlywood;
 }
 
-button:hover{
-    background-color: rgb(247, 179, 90);
-  }
-  
-  button:active {
+button:hover {
+  background-color: rgb(247, 179, 90);
+}
+
+button:active {
   background-color: rgb(231, 134, 7);
 }
 
 input:focus {
-outline: 0;
+  outline: 0;
 }
+
+div#pk {
+  background-color: pink;
+  height: 100px;
+  width: 100px;
+}
+
+p#text {
+  background-color: aqua;
+  /* height: 30px;
+  width: 500px; */
+  /* min-height: 70px;
+  max-height: 750px;
+  /* width: 50px; */
+  /* min-width: 250px;
+  max-width: 1200px;  */
+  /* overflow-y:auto; */
+  /* overflow-x:scroll; */
+  /* overflow: auto;
+  border-width: 2px;
+  border-color: blue; */
+  /* border-style: solid; */
+  border: 1px black solid;
+
+  /* border-top-right-radius: 200px;
+  border-bottom-right-radius: 200px;
+  border-bottom-left-radius: 200px;
+  border-top-left-radius: 200px; */
+
+  /* border-radius: 10px 20px 30px 40px; */
+  /* border-radius: 10px 20px; */
+}
+
+div.padding {
+  /* padding: 5px; */
+  /* background-color: rgb(255 0 0); */
+  /* background-color: black; */
+  /* color: rgb(255 255 255); */
+  box-shadow: 5px 10px 2px 0px red inset;
+  padding: 10px;
+  margin: 20px;
+  /* padding-left: -10px; */
+  /* padding-top: -5px; */
+  /* margin-bottom: -25px; */
+}
+
+ul {
+  /* list-style-type: decimal-leading-zero;
+  list-style-position: inside; */
+  /* list-style: circle inside; */
+  list-style-image: url("https://th.bing.com/th/id/OIP.x6L3bm980IYcT13CI9iDewHaHa?w=186&h=186&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+}
+
+li {
+  background-color: pink;
+}
+
+table {
+  border: 1px solid black;
+  /* border-collapse: collapse; */
+  empty-cells: hide;
+  cursor: copy;
+}
+
+td {
+  border: 1px solid blue;
+  background-color: yellow;
+  text-shadow: 4px 4px 1px red;
+}
+
+table tr {
+  /* border: 2px solid black; */
+}
+
+.absolute {
+  height: 500px;
+  width: 500px;
+  background-color: black;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.relative-parent {
+  height: 800px;
+  width: 800px;
+  background-color: blue;
+
+}
+
+.relative {
+  /* height: 500px; */
+  /* width: 10%; */
+  width: 50vw;
+  height: 50vh;
+
+  /* width: 500px; */
+  background-color: pink;
+  /* position: relative; */
+  /* top: 10px;
+  left: 50px;
+  z-index: 2; */
+  position: relative;
+  z-index: 2;
+}
+
+.fixed {
+  height: 500px;
+  width: 500px;
+  background-color: yellow;
+  position: fixed;
+  right: 0;
+  top: 0;
+}
+
+
+.absolute-parent {
+  height: 750px;
+  width: 750px;
+  background-color: green;
+  position: relative;
+}
+
+.sticky {
+  height: 500px;
+  width: 500px;
+  background-color: orange;
+  position: sticky;
+  top: 10px;
+  z-index: 1;
+}
+
+
