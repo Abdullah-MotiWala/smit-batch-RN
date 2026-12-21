@@ -1,0 +1,106 @@
+@font-face {
+  font-family: "micheal";
+  src: url("AgravePro-VariableFont_wght.ttfs");
+}
+
+* {
+  margin: 0;
+}
+
+p {
+  color: pink;
+}
+
+div.main {
+  height: 250px;
+  width: 250px;
+  /* background-color: #0000ff; */
+  /* background-color: rgba(0,0,255,0.5); */
+  /* background-color:  hsla(0,100%,100%,0.5); */
+  background-color: hsl(50, 90%, 50%);
+  border: 1px solid black;
+  font-family: "micheal", "Times New Roman", Times, serif;
+}
+
+div > p {
+  color: green;
+}
+
+div p {
+  color: red;
+}
+
+p {
+  /* text-transform: lowercase; */
+  /* text-transform: uppercase; */
+  text-transform: capitalize;
+  text-decoration: none;
+  line-height: 12px;
+  word-spacing: 12px;
+  letter-spacing: 2px;
+  text-align: justify;
+  text-indent: 12px;
+}
+
+a {
+  text-decoration: none;
+  /* color: inherit; */
+}
+
+a:visited {
+  /* visibility: hidden; */
+  background-color: blue;
+  display: none;
+  color: black;
+}
+
+a:link {
+    background-color: black;
+  /* display: inline; */
+}
+
+
+a:hover {
+    background-color: pink;
+}
+
+a:active {
+    background-color: green;
+}
+
+input:focus {
+    outline: none;
+    background-color: yellow;
+}
+
+input:hover {
+    background-color: aqua;
+}
+
+
+ul {
+    /* list-style-type: circle;
+    list-style-position: inside; */
+    list-style: disc outside;
+}
+
+li {
+    background-color: orange;
+}
+
+
+table {
+    border: 1px solid black;
+    empty-cells: hide;
+    border-spacing: 12px;
+    cursor:zoom-in;
+    /* border-collapse: collapse; */
+}
+
+tr {
+    /* border: 1px solid blanchedalmond; */
+}
+
+td {
+    border: 1px solid blue;
+}
