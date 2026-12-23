@@ -55,52 +55,107 @@ a:visited {
 }
 
 a:link {
-    background-color: black;
+  background-color: black;
   /* display: inline; */
 }
 
-
 a:hover {
-    background-color: pink;
+  background-color: pink;
 }
 
 a:active {
-    background-color: green;
+  background-color: green;
 }
 
 input:focus {
-    outline: none;
-    background-color: yellow;
+  outline: none;
+  background-color: yellow;
 }
 
 input:hover {
-    background-color: aqua;
+  background-color: aqua;
 }
 
-
 ul {
-    /* list-style-type: circle;
+  /* list-style-type: circle;
     list-style-position: inside; */
-    list-style: disc outside;
+  list-style: disc outside;
 }
 
 li {
-    background-color: orange;
+  background-color: orange;
 }
 
-
 table {
-    border: 1px solid black;
-    empty-cells: hide;
-    border-spacing: 12px;
-    cursor:zoom-in;
-    /* border-collapse: collapse; */
+  border: 1px solid black;
+  empty-cells: hide;
+  border-spacing: 12px;
+  cursor: zoom-in;
+  /* border-collapse: collapse; */
 }
 
 tr {
-    /* border: 1px solid blanchedalmond; */
+  /* border: 1px solid blanchedalmond; */
 }
 
 td {
-    border: 1px solid blue;
+  border: 1px solid blue;
+}
+
+a {
+  background-color: green !important;
+  width: 250px;
+  display: inline-block;
+}
+div.square {
+  height: 600px;
+  /* width: 50vw; */
+  min-width: 250px;
+  max-width: 50vw;
+  background-color: blue;
+  border-style: dashed;
+  /* border-width: 2px 2px 4px 4px;  */
+  border-color: white;
+  border: 2px solid black;
+  /* border-radius: 6px 6px 2px 0px; */
+  /* border-top-right-radius: ; */
+  /* border-top-width: 2px; */
+  /* margin: 4px 4px 4px 4px; */
+  /* margin-top: 4px;
+  margin-left: 8px ; */
+  margin: 6px;
+  padding: 6px;
+}
+
+/* div.square {} */
+
+div.absolute {
+  height: 150px;
+  /* width: 150px; */
+  width: 50%;
+  background-color: pink;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+div.absolute-parent {
+  height: 500px;
+  width: 500px;
+  position: relative;
+  background-color: orange;
+}
+
+div.relative {
+  height: 150px;
+  width: 150px;
+  /* width: 50vw; */
+  background-color: red;
+  /* position: relative; */
+  /* position: fixed; */
+  /* top: 20px;
+  left: 20px; */
+  /* position: absolute; */
+  position: sticky;
+  top: 20px;
 }
