@@ -1,0 +1,63 @@
+div.flex {
+    display: flex;
+
+    background-color: blue;
+    /* justify-content: space-evenly; */
+    flex-wrap: wrap;
+    height: 1200px;
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse; */
+    justify-content: center;
+    align-items: start;
+    /* align-content: center; */
+    /* row-gap: 12px;
+    column-gap: 12px; */
+    gap: 12px;
+    /* justify-content: flex-start; */
+
+}
+
+div.flex > div {
+    height: 250px;
+    width: 250px;
+    background-color: red;
+    border: 1px solid white;
+    color: white;
+    font-size: 24px;
+    padding: 4px;
+}
+/* div#three {
+    flex-grow: 2;
+}
+div#two {
+    flex-grow: 1;
+} */
+/* 
+div#five {
+    order: 2;
+}
+div#three {
+    order: 1;
+} */
+
+/* div.flex > div {
+    flex-grow: 1;
+}
+
+div.flex > div#three {
+    flex-grow: 2;
+}
+
+div.flex > div#five {
+    flex-grow: 3;
+} */
+
+div.flex > div#two {
+    flex-shrink: 2;
+    align-self: center;
+}
+
+
+div.flex > div#one {
+    flex-shrink: 3;
+}

@@ -1,0 +1,45 @@
+div.nav {
+  display: flex;
+}
+
+div.nav > div.logo {
+  background-color: blue;
+  flex-grow: 1;
+  display: inherit;
+  align-items: center;
+  justify-content: start;
+}
+
+div.nav > div.menu {
+    background-color: yellow;
+    flex-grow: 4;
+}
+
+div.nav > div.btns {
+    background-color: red;
+    flex-grow: 1;
+    display: inherit;
+    align-items: center;
+    justify-content: center;
+}
+
+
+div.nav > div.menu > ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+
+}
+
+div.nav > div.menu > ul > li {
+    background-color: blue;
+    padding: 6px;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+div.nav > div.menu > ul > li:hover {
+    background-color: rgb(72, 72, 230);
+    color: rgb(81, 84, 86);
+}
