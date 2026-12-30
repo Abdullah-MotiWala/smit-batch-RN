@@ -1,0 +1,91 @@
+/* .box {
+  height: 500px;
+  width: 500px;
+  background-color: red;
+  animation-name: kuchbhinhi;
+  animation-duration: 5s;
+  animation-fill-mode: backwards;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-direction:alternate-reverse;
+}
+
+
+
+@keyframes kuchbhinhi {
+    from {
+        background-color: red;
+    }
+    to {
+        background-color: orange;
+    }
+} */
+
+/* .box-2 {
+  height: 50px;
+  width: 50px;
+  background-color: yellow;
+  position: absolute;
+  animation: around 5s alternate infinite;
+  top: 0;
+  left: 0;
+} */
+
+@keyframes around {
+  /* 0% { */
+  /* top: 0; */
+  /* left: 0; */
+  /* transform: scale(1.1); */
+  /* } */
+
+  25% {
+    top: 0;
+    left: calc(100vw - (50px * 1.3));
+    transform: scale(1.3);
+  }
+  50% {
+    left: calc(100vw - (50px * 1.5));
+    top: calc(100vh - (50px * 1.5));
+    transform: scale(1.5);
+  }
+  75% {
+    left: 0;
+    top: calc(100vh - (50px * 1.9));
+    transform: scale(1.9);
+  }
+}
+
+.box {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  background-color: blue;
+  top: 0;
+  left: 0;
+  transition: all 3s;
+  /* transform: rotate(60deg); */
+  /* transform: scale(1) rotate(90deg); */
+  /* transform: scale(2); */
+  /* transform: translateY(20px); */
+  /* animation: space 3s ;
+  animation-timing-function:linear; */
+}
+
+
+.box:hover {
+    transform: rotate(60deg);
+    background-color: red;
+}
+
+
+@keyframes space {
+    from {
+        top: 0;
+        left: 0;
+    }
+    to {
+        left: calc(100vw - 100px);
+    }
+}
+
+
